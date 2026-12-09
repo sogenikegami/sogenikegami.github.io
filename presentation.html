@@ -19,12 +19,17 @@
       border-bottom: none;
       border-radius: 0;
       background-color: #f4f4f4;
-      margin-right: 5px;
+      margin-right: 0px;
       font-weight: bold;
+    }
+    .tab + .tab {
+      margin-left: -1px;
     }
     .tab.active {
       background-color: white;
       border-bottom: 2px solid white;
+      position: relative;
+      z-index: 1;
     }
 
     /* ====== コンテンツの共通部分 ====== */
@@ -49,7 +54,7 @@
       padding: 6px 12px;
       cursor: pointer;
       background-color: #eee;
-      margin-right: 5px;
+      margin-right: 0;
       border-radius: 5px 5px 0 0;
     }
     .subtab.active {
@@ -88,25 +93,26 @@
     <!-- ===== International ===== -->
     <div id="international" class="tab-content active">
   
-        <ul>
-          <li>S. Ikegami, K Fukui, R. Pohle, and Y. Motome. MAR-B40#6: "Kitaev meets AKLT in spin-3/2 honeycomb systems",
-          <a href="https://summit.aps.org/", target="_blank">APS Global Physics Summit</a>, Denver, Co, US. Mar. 2026.
-          </li>
-        
+        <ul>        
           <li>S. Ikegami, K Fukui, R. Pohle, and Y. Motome. Kitaev Quantum Spin Liquid versus AKLT state in a Spin-3/2 Honeycomb Magnet: Competition and Quantum fluctuations.
-          <a href="https://smartconf.jp/content/sces2026" target="_blank">International Conference on Strongly Correlated Electron Systems 2026 (SCES 2026)</a>,
-            Toyama International Conference Center, Toyama, Japan. Sep.-Oct. 2026.
+            <a href="https://smartconf.jp/content/sces2026" target="_blank">International Conference on Strongly Correlated Electron Systems 2026 (SCES 2026)</a>,
+            Toyama International Conference Center, Toyama, Japan. Sep.-Oct. 2026. [poster]
+          </li>
+          <li>S. Ikegami, K Fukui, R. Pohle, and Y. Motome. MAR-B40#6: "Kitaev meets AKLT in spin-3/2 honeycomb systems",
+            <a href="https://summit.aps.org/", target="_blank">APS Global Physics Summit</a>, Denver, Co, US. Mar. 2026. [oral]
           </li>
           <li>S. Ikegami, K Fukui, R. Pohle, and Y. Motome. Unhappy S = 3/2 Spins under Bilinear-Biquadratic-Bicubic Interactions,
             <a href="https://crystal.k.u-tokyo.ac.jp/IWUE2025" target="_blank">The International Workshop on Exotic Quantum Phases due to Unhappy Electrons</a>,
-            Univesity of Tokyo, Japan. Nov. 2025.
+            Univesity of Tokyo, Japan. Nov. 2025. [poster]
           </li>
           <li>S. Ikegami, K Fukui, R. Pohle, and Y. Motome. Multipole orders and quantum spin liquids in S=3/2 quantum spin models, 
             <a href="https://indico.ictp.it/event/10859/overview" target="_blank">Joint ICTP-WE Heraeus School and Workshop on Advances in Quantum Matter: Pushing the Boundaries</a>, 
-            ICTP, Italy. Aug. 2025.</li>
+            ICTP, Italy. Aug. 2025. [poster]
+          </li>
           <li>S. Ikegami, K Fukui, S. Okumura, Y. Kato, and Y. Motome. Topological phase diagram of the Haldane model on a Bishamon-kikko--honeycomb lattice, 
             CEMS topical meeting on emergent phenomena in topological quantum materials, 
-            RIKEN, Japan. May. 2024.</li>
+            RIKEN, Japan. May 2024. [poster]
+          </li>
         </ul>
     </div>
 
@@ -114,15 +120,14 @@
     <div id="domestic" class="tab-content">
       
         <ul>
-          <li>池上草玄, 求幸年. モジュラークリロフ複雑度から探るトポロジカル秩序. 日本物理学会 第81回年次大会, 東京大学, 2026年9月.</li>
-          <li>池上草玄, 福井毅勇, ポーレリコ, 求幸年. S=3/2 量子スピン系における高次スピン相互作用と多極子秩序. 日本物理学会 第80回年次大会, 広島大学, 2025年9月.</li>
-          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. 毘沙門亀甲-ハニカム格子における乱れと局所トポロジー. 日本物理学会 第79回年次大会, 北海道大学, 2024年9月.</li>
-          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. 乱れのある毘沙門亀甲-ハニカム格子における実空間トポロジー. 物性夏の学校, ホテルたつき, 2024年8月.</li>
-          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. 毘沙門亀甲-ハニカム格子上のHaldane模型におけるトポロジカル相図, 日本物理学会, オンライン, 2024年3月.</li>
-        
-          <li>池上草玄, 求幸年. Modular Krylov complexity as a probe of quantum systems. <a href="https://indico.yukawa.kyoto-u.ac.jp/event/88/overview" target="_blank">量子基礎・量子情報の新展開</a>, 京都大学基礎物理学研究所, 2026年8月</li>
-          <li>池上草玄, 福井毅勇, ポーレリコ, 求幸年. Multipole orders and quantum spin liquids in S=3/2 quantum spin models. 計算物理春の学校, 沖縄県市町村自治会館, 2025年3月.</li>
-          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. Real space topology on a disordered Bishamon-kikko--honeycomb lattice. 物性夏の学校, ホテルたつき, 2024年8月.</li>
+          <li>池上草玄, 求幸年. モジュラークリロフ複雑度から探るトポロジカル秩序. 日本物理学会 第81回年次大会, 東京大学, 2026年9月. [oral]</li>
+          <li>池上草玄, 求幸年. Modular Krylov complexity as a probe of quantum systems. <a href="https://indico.yukawa.kyoto-u.ac.jp/event/88/overview" target="_blank">量子基礎・量子情報の新展開 [poster]</a>, 京都大学基礎物理学研究所, 2026年8月</li>
+          <li>池上草玄, 福井毅勇, ポーレリコ, 求幸年. S=3/2 量子スピン系における高次スピン相互作用と多極子秩序. 日本物理学会 第80回年次大会, 広島大学, 2025年9月. [oral]</li>
+          <li>池上草玄, 福井毅勇, ポーレリコ, 求幸年. Multipole orders and quantum spin liquids in S=3/2 quantum spin models. 計算物理春の学校, 沖縄県市町村自治会館, 2025年3月. [poster]</li>
+          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. 毘沙門亀甲-ハニカム格子における乱れと局所トポロジー. 日本物理学会 第79回年次大会, 北海道大学, 2024年9月. [oral]</li>
+          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. 乱れのある毘沙門亀甲-ハニカム格子における実空間トポロジー. 物性夏の学校, ホテルたつき, 2024年8月. [oral]</li>
+          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. Real space topology on a disordered Bishamon-kikko--honeycomb lattice. 物性夏の学校, ホテルたつき, 2024年8月. [poster]</li>
+          <li>池上草玄, 福井毅勇, 奥村駿, 加藤康之, 求幸年. 毘沙門亀甲-ハニカム格子上のHaldane模型におけるトポロジカル相図, 日本物理学会, オンライン, 2024年3月. [oral]</li>
         </ul>
     </div>
 
