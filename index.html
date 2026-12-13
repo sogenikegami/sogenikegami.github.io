@@ -4,83 +4,99 @@
   <meta charset="UTF-8">
   <title>Sogen Ikegami</title>
   <meta name="keywords" content="sogen ikegami">
-  <meta name="description" content="Sogen Ikegami's site">
+  <meta name="description" content="Sogen Ikegami's academic profile and research interests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="include.js" defer></script>
   <link rel="stylesheet" href="index.css">
 </head>
-  
+
 <body>
   <div id="header"></div>
-  
-  <div id="outer"> 
+
   <div id="content-wrapper">
-    
-  <main>
-    <div id="inner">
-      <h2>About me</h2>
-      <p>I'm a PhD student in <a href="https://www.motome-lab.t.u-tokyo.ac.jp/index-e.html" target="_blank">Motome group</a>, Department of Applied Physics, the University of Tokyo.</p>
-      <p>I am broadly interested in topological order and exotic phases of matter, spanning condensed matter physics, quantum field theory, and quantum information science.</p> 
-      <p>My recent work has focused on strongly correlated electron systems (quantum spin liquids and magnetic multipole physics), but I am also eager to explore problems at the interface of field theory and quantum information.</p>
-    </div>
-  
-    <div id="CV">
-      <h2>CV</h2>
-        <ul>
-          <li>Apr. 2026 -: Doctor student at Department of Applied Physics, The University of Tokyo</li>
-          <li>Apr. 2024 - Mar. 2026: Master student at Department of Applied Physics, The University of Tokyo</li>
-          <li>Apr. 2020 - Mar. 2024: Bachelor of Engineering: Department of Applied Physics, The University of Tokyo </li>
-        </ul>
-    </div>
+    <main>
+      <section id="inner" class="profile" aria-labelledby="profile-title">
+        <div class="profile-photo" role="img" aria-label="Profile photo placeholder">
+          <img src="images/self-pic2.jpg" alt="Profile photo of Sogen Ikegami">
+        </div>
+        <div class="profile-copy">
+          <div class="profile-name">
+            <h2 id="profile-title">Sogen Ikegami</h2>
+            <h3 id="profile-title">(池上草玄)</h3>
+          </div>  
+          <p class="profile-lead">I'm a PhD student at the department of Applied Physics, the University of Tokyo.</p>
+          <p>My research interests center on quantum many-body physics, lying at the intersection of quantum information, condensed matter physics, 
+            and mathematical physics. I am a member of <a href="https://www.motome-lab.t.u-tokyo.ac.jp/index-e.html" target="_blank" rel="noopener noreferrer">Motome group</a>. <br>
+            東大物理工学専攻<a href="https://www.motome-lab.t.u-tokyo.ac.jp/" target="_blank" rel="noopener noreferrer">求研究室</a>にて、量子多体系を中心に量子情報、物性、数理物理に興味を持って研究しています。
+          </p>
+          <nav class="profile-links" aria-label="Profile links">
+            <a class="primary-link" href="publication.html">Publications</a>
+            <a href="#CV">CV</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+      </section>
 
-    <br/>
-    
-    <div id="support">
-      <h2>Financial support</h2>
-        <ul>
-          <li>Oct. 2024 - Mar. 2029: World-leading Innovative Graduate Study program for Materials Research, Information, and Technology <a href="https://www.merit.t.u-tokyo.ac.jp/merit/en/index.html" target="_blank">(MERIT-WINGS)</a></li>
-          <li>Apr. 2024 - Mar. 2029: <a href="https://hirose-isf.or.jp/" target="_blank">Hirose Foundation</a> </li>
+      <!--<section class="content-section research-section" aria-labelledby="research-title">
+        <h2 id="research-title">Research interests</h2>
+        <ul class="interest-list">
+          <li>Entanglement</li>
+          <li>Quatnum complexity</li>
+          <li>Topological order</li>
+          <li>Quantum spin liquids</li>
         </ul>
-    </div>
+      </section>
+      -->
 
-     <br/>
-    
-    <div id="exp">
-      <h2>Experience</h2>
-        <ul>
-          <li>Oct. 2025 - Mar. 2026: Teaching Assistant (Math exercise; 数学演習)
-          <li>Oct. 2024 - Mar. 2025: Teaching Assistant (Statistical Mechanics II; 統計力学第二)
+      <section id="upcoming" class="content-section" aria-labelledby="upcoming-title">
+        <h2 id="upcoming">Upcoming events</h2>
+        <ul class="upcoming-list">
+          <li><span class="upcoming-date">Dec. 14-15, 2026</span><span>
+            <a href="https://cds.phys.s.u-tokyo.ac.jp/events/annual-meeting-2026/" target="_blank" rel="noopener noreferrer">Correlation design science Annual meeting 2026</a>, Tokyo</span></li>
+          <li><span class="upcoming-date">Dec. 17-18, 2026</span><span>HQI(Harvard) - FQSP(RIKEN) The 3rd Workshop, Riken</span></li>
+          <li><span class="upcoming-date">Mar. 1-5, 2027</span><span><a href="https://indico.yukawa.kyoto-u.ac.jp/event/104/" target="_blank" rel="noopener noreferrer">NQS2027</a>, Kyoto</span></li>
+          <li><span class="upcoming-date">Apr. 11-16, 2027</span><span><a href="https://summit.aps.org/" target="_blank" rel="noopener noreferrer">APS global physics summit</a>, Atlanta</span></li>
         </ul>
-    </div>
+      </section>
 
-    <br/>
-    
-    <div id="awards">
-      <h2>Awards</h2>
-        <ul>
-          <li>Feb. 2026: Outstanding Master Thesis Award (田中昭二賞(物理工学優秀修士論文賞))
-          <li>Feb. 2024: Outstanding Bachelor Thesis Award (物理工学科優秀卒業論文賞)
-        </ul>
-    </div>
-  </main>
 
-  <!--  
-  <aside>
-    <div id="middle-inner">
-      <div class="side-title">menu</div>
-      <div class="side">
-        <ul>
-          <li>記事ページへのリンク</li>
-          <li>記事ページへのリンク</li>
+      <section id="CV" class="content-section" aria-labelledby="cv-title">
+        <h2 id="cv-title">Education</h2>
+        <ul class="timeline-list">
+          <li><span class="timeline-date">Apr. 2026 -</span><span>PhD student, Department of Applied Physics, The University of Tokyo</span></li>
+          <li><span class="timeline-date">Apr. 2024 - Mar. 2026</span><span>Master's student, Department of Applied Physics, The University of Tokyo</span></li>
+          <li><span class="timeline-date">Apr. 2020 - Mar. 2024</span><span>Bachelor of Engineering, Department of Applied Physics, The University of Tokyo</span></li>
         </ul>
+      </section>
+
+      <div class="details-grid">
+        <section id="support" class="content-section" aria-labelledby="support-title">
+          <h2 id="support-title">Financial support</h2>
+          <ul class="detail-list">
+            <li>Oct. 2024 - Mar. 2029: World-leading Innovative Graduate Study program for Materials Research, Information, and Technology <a href="https://www.merit.t.u-tokyo.ac.jp/merit/en/index.html" target="_blank" rel="noopener noreferrer">(MERIT-WINGS)</a></li>
+            <li>Apr. 2024 - Mar. 2029: <a href="https://hirose-isf.or.jp/" target="_blank" rel="noopener noreferrer">Hirose Foundation</a></li>
+          </ul>
+        </section>
+
+        <section id="exp" class="content-section" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <ul class="detail-list">
+            <li>Oct. 2025 - Mar. 2026: Teaching Assistant, Math Exercise (数学演習)</li>
+            <li>Oct. 2024 - Mar. 2025: Teaching Assistant, Statistical Mechanics II (統計力学第二)</li>
+          </ul>
+        </section>
+
+        <section id="awards" class="content-section" aria-labelledby="awards-title">
+          <h2 id="awards-title">Awards</h2>
+          <ul class="detail-list">
+            <li>Feb. 2026: Outstanding Master's Thesis Award (田中昭二賞 / 物理工学優秀修士論文賞)</li>
+            <li>Feb. 2024: Outstanding Bachelor's Thesis Award (物理工学科優秀卒業論文賞)</li>
+          </ul>
+        </section>
       </div>
-    </div>
-  </aside>
-  -->
-    
-  <div id="footer"></div>
-  <!--<footer>© 2025 sogen ikegami</footer>-->
-  
-  </div></div>
+    </main>
+
+    <div id="footer"></div>
+  </div>
 </body>
 </html>
